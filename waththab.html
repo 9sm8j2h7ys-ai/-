@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>وَثَّاب</title>
+<meta name="claude:search" content="نموذج أولي تفاعلي لمنظومة تربط الإسعاف ورجل المرور بدرون يقرأ الازدحام. يقارن المستخدم خريطة الرحلة وزمنها قبل الدرون وبعده، ويجرب إشعارات الطريق البديل وفتح التقاطعات.">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FBF7F0;--card:#FFFDF9;--ink:#2F2835;--mute:#756C79;--line:#E9DFD0;--purple:#3B1466;--gold:#C9A24B;--red:#C0362C;--green:#2E8B57;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,Tahoma,sans-serif}
+main{max-width:860px;margin:auto;padding:20px 16px}
+h1{font:700 3.4rem/1.3 "Reem Kufi",Tajawal,sans-serif;color:var(--purple);margin:0}
+h2{font-size:1.1rem;color:var(--purple);margin:24px 0 8px}
+p{margin:0;color:var(--mute)}
+button{font:700 1rem Tajawal,Tahoma,sans-serif;background:var(--gold);color:#2A1B05;border:2px solid var(--gold);border-radius:10px;padding:9px 18px;cursor:pointer}
+button[aria-pressed=false]{background:transparent;color:var(--ink)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+svg{width:100%;height:auto;display:block}
+svg text{font:700 14px Tajawal,Tahoma,sans-serif;fill:var(--ink);text-anchor:middle}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;text-align:center}
+.times b{display:block;font-size:1.6rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+ul{list-style:none;padding:0;margin:0}
+li{border-bottom:1px solid var(--line);padding:8px 0}
+li button{display:block;margin-top:6px}
+main{width:1000px;max-width:none}
+.bar{margin:10px 0}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.win{background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.win summary{cursor:pointer;padding:14px 16px;font-weight:700;font-size:1.15rem;color:var(--purple);display:flex;justify-content:space-between}
+.win summary::-webkit-details-marker{display:none}
+.win summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1}
+.win[open] summary{border-bottom:2px solid var(--line)}
+.win[open] summary::after{content:"×"}
+.win>div{padding:12px}
+.win .box{border:0;padding:0;margin:0!important}
+.win .times .box{border:1px solid var(--line);padding:10px}
+.win.fixed summary{cursor:default}
+.win.fixed summary::after{content:none}
+</style>
+</head>
+<body>
+<main>
+<h1>وَثَّاب</h1>
+<p>كل ثانية تصنع فرقًا.. ووَثَّاب يجعل الطريق أكثر جاهزية.</p>
+
+<div class="box" id="dv"><svg viewBox="0 0 400 160" style="direction:ltr" role="img" aria-label="كاميرا الدرون ترصد السيارات"><rect width="400" height="160" rx="10" fill="#4B4654"/><path d="M0 88H400" stroke="#E8BE3A" stroke-width="4"/><g id="det"><rect x="60" y="62" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="56" y="58" width="42" height="26" fill="none" stroke="#FF6B5E" stroke-width="2"/><rect x="108" y="62" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="104" y="58" width="42" height="26" fill="none" stroke="#FF6B5E" stroke-width="2"/><rect x="156" y="62" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="152" y="58" width="42" height="26" fill="none" stroke="#FF6B5E" stroke-width="2"/><rect x="204" y="62" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="200" y="58" width="42" height="26" fill="none" stroke="#FF6B5E" stroke-width="2"/><rect x="84" y="96" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="80" y="92" width="42" height="26" fill="none" stroke="#FF6B5E" stroke-width="2"/><rect x="132" y="96" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="128" y="92" width="42" height="26" fill="none" stroke="#FF6B5E" stroke-width="2"/><rect x="290" y="28" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="286" y="24" width="42" height="26" fill="none" stroke="#2EE59D" stroke-width="2"/><rect x="320" y="120" width="34" height="18" rx="5" fill="#C9C4CF"/><rect x="316" y="116" width="42" height="26" fill="none" stroke="#2EE59D" stroke-width="2"/></g><path d="M10 26V10H26M374 10H390V26M390 134V150H374M26 150H10V134" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<ul id="rd"></ul></div>
+<div class="bar">
+<button id="bB" aria-pressed="true">قبل الدرون | Before drone</button>
+<button id="bA" aria-pressed="false">بعد الدرون | After drone</button>
+<button id="go">ابدأ الرحلة | Start trip</button>
+</div>
+
+<div class="box" style="margin-bottom:12px;direction:ltr"><h2 style="margin:0 0 8px;text-align:center" dir="rtl">مشهد اليوتيرن</h2>
+<svg id="sc" viewBox="0 0 400 300" role="img" aria-label="رسم متحرك لسيارة إسعاف عند يوتيرن مزدحم"></svg>
+<div id="role" dir="rtl" aria-live="polite" style="margin-top:8px;padding:10px 12px;border-radius:10px;background:#3B1466;color:#fff;min-height:84px"></div></div>
+<div class="box">
+<svg viewBox="0 0 400 300" role="img" aria-label="خريطة: اليوتيرن القريب مقارنة بالطريق المزدحم">
+<g fill="#DDD3C3"><rect x="15" y="52" width="370" height="56" rx="8"/><rect x="15" y="182" width="370" height="56" rx="8"/><rect x="160" y="105" width="80" height="80"/><rect class="long" x="322" y="105" width="56" height="80"/></g>
+<path class="long" d="M248 210H322" stroke="#C0362C" stroke-width="22" opacity=".8"/>
+<path id="pB" d="M45 210H350V80H45" fill="none" stroke="#756C79" stroke-width="4" stroke-dasharray="8 6"/>
+<path id="pA" d="M45 210H180C232 210 232 80 180 80H45" fill="none" stroke="#2E8B57" stroke-width="6" opacity="0"/>
+<text x="48" y="32">البلاغ</text><text x="300" y="32">طريق العودة</text>
+<text x="125" y="150">اليوتيرن</text><text class="long" x="285" y="172" style="fill:#C0362C">ازدحام شديد</text>
+<text x="48" y="262">الإسعاف</text><text x="300" y="262">الشارع الرئيسي</text>
+<circle cx="45" cy="210" r="9" fill="#3B1466"/><circle cx="45" cy="80" r="9" fill="#C0362C"/>
+<g id="off" opacity="0"><circle id="s1" cx="160" cy="232" r="10" fill="#C9A24B" stroke="#fff" stroke-width="2"/><text x="155" y="262">رجل المرور</text></g>
+<text id="legend" x="200" y="292"></text>
+<g id="dr" stroke="#3B1466" stroke-width="3" fill="#FFFDF9"><path d="M188 98l28 24M216 98l-28 24"/><circle cx="188" cy="98" r="7"/><circle cx="216" cy="98" r="7"/><circle cx="188" cy="122" r="7"/><circle cx="216" cy="122" r="7"/></g>
+<g id="amb"><path d="M-18 6V-1L-11-9H-3V-12H19V6Z" fill="#fff" stroke="#C0362C" stroke-width="2"/><path d="M-14-1L-10-6H-6V-1Z" fill="#9FD0EC"/><path d="M3-3H13M8-8V2" stroke="#C0362C" stroke-width="3"/><circle cx="-10" cy="7" r="4" fill="#2F2835"/><circle cx="11" cy="7" r="4" fill="#2F2835"/></g>
+</svg>
+<p id="st" aria-live="polite"></p>
+</div>
+
+<div class="times">
+<div class="box">قبل الدرون<b style="color:var(--red)">18 د</b></div>
+<div class="box">بعد الدرون<b style="color:var(--green)">7 د</b></div>
+<div class="box">الفرق<b style="color:var(--purple)">11 د</b></div>
+</div>
+<p>أزمنة افتراضية للتوضيح، ووقت الوصول أقصر بنحو 61%.</p>
+
+<div class="two">
+<section><h2>شاشة سائق الإسعاف</h2><div class="box"><ul id="la"></ul></div></section>
+<section><h2>شاشة رجل المرور</h2><div class="box"><ul id="lo"></ul></div></section>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let after=false,raf,timers=[];
+function add(list,text){const li=document.createElement('li');li.textContent=text;$(list).appendChild(li);return li}
+function place(f){
+  const p=$(after?'pA':'pB'),L=p.getTotalLength(),d=f*L,q=p.getPointAtLength(d);
+  // الرسمة أصلاً متجهة لليسار، فنقلبها أو نديرها حسب اتجاه السير
+  const m=p.getPointAtLength(Math.max(0,d-2)),n=p.getPointAtLength(Math.min(L,d+2)),dx=n.x-m.x,dy=n.y-m.y;
+  const turn=Math.abs(dx)>=Math.abs(dy)?`scale(${dx>0?-1:1} 1)`:`rotate(${dy<0?90:-90})`;
+  $('amb').setAttribute('transform',`translate(${q.x} ${q.y}) ${turn}`);
+}
+// المشهد المتحرك
+const car=(id,c)=>`<g id="${id}"><rect x="-19" y="-11" width="38" height="22" rx="7" fill="${c}" stroke="#fff" stroke-width="1.5"/><rect x="4" y="-8" width="7" height="16" rx="2" fill="#9FD0EC"/></g>`;
+$('sc').setAttribute('viewBox','0 0 400 480');
+$('sc').innerHTML=`<rect width="400" height="480" rx="10" fill="#EFE9E0"/><rect y="30" width="400" height="402" fill="#6B6771"/>
+<path d="M0 84H400M0 137H400M0 380H400" stroke="#fff" stroke-width="2" stroke-dasharray="12 12" opacity=".6"/>
+<path d="M0 325H400" stroke="#fff" stroke-width="3" opacity=".8"/>
+<path d="M0 220H190M325 220H400" stroke="#8DA37E" stroke-width="60"/>
+<text x="55" y="225" style="fill:#fff">جزيرة وسطية</text><text x="362" y="225" style="fill:#fff">اليوتيرن</text><text x="325" y="21">◀ طريق العودة</text><text x="325" y="452">طريق الإسعاف ▶</text>
+<path d="M30 277H245C321 277 321 163 245 163H90" fill="none" stroke="#2EE59D" stroke-width="4" stroke-dasharray="10 7"/>
+<path d="M104 151L88 163L104 175" fill="none" stroke="#2EE59D" stroke-width="5"/>
+<g id="cones" fill="#F28C28" stroke="#fff">${[40,80,120,160,215,250].map(x=>`<path d="M${x-8} 312L${x} 292L${x+8} 312Z"/>`).join('')}</g>`
++[0,1,2,3,4].map(i=>car('q'+i,['#C9A66B','#2F2835','#4A5D80'][i%3])).join('')
++[0,1,2,3,4,5].map(i=>car('s'+i,['#EDEBEF','#4A5D80','#C9A66B'][i%3])+car('u'+i,['#2F2835','#C9A66B','#EDEBEF'][i%3])+car('t'+i,['#EDEBEF','#4A5D80','#C9A66B'][i%3])).join('')
++`<g id="am"><rect x="-27" y="-14" width="54" height="28" rx="6" fill="#fff" stroke="#C0362C" stroke-width="2.5"/><rect x="14" y="-10" width="8" height="20" rx="2" fill="#9FD0EC"/><path d="M-14 0H4M-5-9V9" stroke="#C0362C" stroke-width="5"/><rect id="lamp" x="7" y="-12" width="5" height="24" rx="2" fill="#C0362C"/></g>
+<text id="only" x="200" y="473" style="font-size:14px;fill:#2E8B57">السيارات متوقفة قبل الفتحة، واليوتيرن للإسعاف</text>
+<g id="note"><rect x="30" y="256" width="230" height="30" rx="8" fill="#3B1466"/><text x="145" y="276" style="fill:#fff">إشعار لرجل المرور: إسعاف قادم</text></g>
+<g id="of"><path d="M-30 -22V28" stroke="#C0362C" stroke-width="5" stroke-dasharray="8 5"/><circle r="10" fill="#D9A67E"/><path d="M-11-4Q0-19 11-4Z" fill="#2E4A32"/><path d="M-11 11H11L9 36H-9Z" fill="#3F6B45"/><path d="M-9 19H9V25H-9Z" fill="#E8F15A"/><path d="M-9 15L-24 8M-5 36V48M5 36V48" stroke="#2E4A32" stroke-width="6" stroke-linecap="round"/><circle cx="-30" cy="6" r="13" fill="#C0362C" stroke="#fff" stroke-width="2"/><text x="-30" y="10" style="fill:#fff;font-size:12px">قف</text></g>
+<path id="link" d="" stroke="#8D6BC4" stroke-width="3" stroke-dasharray="5 6" fill="none"/>
+<g id="fly" stroke="#3B1466" stroke-width="5"><circle id="beam" r="44" fill="#8D6BC4" fill-opacity=".3" stroke="none"/><path d="M-16-16L16 16M16-16L-16 16"/><g fill="#8D6BC4" stroke="none" opacity=".85"><circle cx="-17" cy="-17" r="8"/><circle cx="17" cy="-17" r="8"/><circle cx="-17" cy="17" r="8"/><circle cx="17" cy="17" r="8"/></g></g>`;
+const move=(id,x,y,a=0)=>$(id).setAttribute('transform',`translate(${x} ${y}) rotate(${a}) scale(${id==='fly'?1:id==='of'?.8:1.15})`);
+const clamp=v=>Math.max(0,Math.min(1,v));
+// حركة المرور مستمرة بسرعة طبيعية، مستقلة عن زمن الرحلة
+function flow(t){
+  const d=t*.17;
+  for(let i=0;i<6;i++){
+    const x=(d+i*80)%480-40;
+    move('s'+i,x,356);move('u'+i,(x+80)%480-40,404);
+    move('t'+i,360-x,i%2?110:57,180);
+  }
+  requestAnimationFrame(flow);
+}
+// مسار اليوتيرن: يمين في الأسفل، لفة، ثم يسار في الأعلى
+function onPath(id,d){
+  if(d<235)return move(id,10+d,277);
+  if(d<415){const t=(d-235)/180,a=t*Math.PI;return move(id,245+Math.sin(a)*57,220+Math.cos(a)*57,-t*180)}
+  move(id,245-(d-415),163,180);
+}
+function read(k){
+  const on=after&&k>0,open=k>.62;
+  $('det').style.display=on?'':'none';
+  // بعد فتح الطريق تختفي السيارات المتكدسة
+  [...$('det').children].forEach((e,i)=>e.style.display=open&&i<12?'none':'');
+  const rows=on?[['السيارات المرصودة',open?'2':'8'],['كثافة الازدحام',open?'منخفضة':'عالية'],['سرعة السير',open?'40 كم/س':'8 كم/س'],['نقطة الاختناق',open?'لا توجد':'اليوتيرن'],['الإجراء',open?'الطريق مفتوح للإسعاف':'إرسال تنبيه للإسعاف ورجل المرور']]:[['حالة الدرون',after?'جاهز للإقلاع':'غير مفعّل']];
+  const h=rows.map(r=>`<li>${r[0]}: <b>${r[1]}</b></li>`).join('');
+  if($('rd').innerHTML!==h)$('rd').innerHTML=h;
+}
+function role(k){
+  const r=!after?['بدون درون','لا يصل بلاغ لرجل المرور قبل وصول الإسعاف، فيعلق في الزحام.']
+  :k===0?['دور الدرون','يسبق الإسعاف، ثم يُشعر رجل المرور المتوفر في المنطقة.']
+  :k<.12?['1. وصول الدرون','يصل أولًا ويرصد فتحة اليوتيرن.']
+  :k<.18?['2. الإشعار','يرسل إشعارًا لأقرب رجل مرور: «إسعاف قادم».']
+  :k<.3?['3. وصول رجل المرور','رجل المرور القريب يأتي إلى بداية الفتحة.']
+  :k<.42?['4. إغلاق المسار','يوقف السيارات التي تريد الدوران، ويضع المثلثات.']
+  :k<.45?['5. التحقق','الدرون يتأكد أن اليوتيرن خالٍ.']
+  :['6. العبور','يدور الإسعاف دون توقف.'];
+  const h=`<b style="color:#E8C97A">${r[0]}</b><br>${r[1]}`;
+  if($('role').innerHTML!==h)$('role').innerHTML=h;
+  $('beam').style.display=k>0&&(k<.45)?'':'none';
+  $('link').setAttribute('d',after&&k>=.12&&k<.24?'M170 235L352 292':'');
+}
+function scene(k){
+  role(k);
+  read(k);
+  [0,1,2,3,4].forEach(i=>{
+    // بعد الدرون: ثلاث سيارات تريد الدوران فيوقفها رجل المرور عند بداية الفتحة
+    $('q'+i).style.display=after&&i>2?'none':'';
+    if(after)move('q'+i,Math.min(140-i*60,20+k*400-i*60),356,-18);
+    else onPath('q'+i,115+i*55+clamp((k-.6)/.3)*700);
+  });
+  onPath('am',after?clamp((k-.45)/.4)*760-50:k<.15?k/.15*40:k<.75?40:40+(k-.75)/.25*720);
+  $('am').style.display=after&&k<.45||k>=.98?'none':'';
+  $('lamp').setAttribute('fill',Math.floor(k*30)%2?'#2F6FD0':'#C0362C');
+  $('only').style.display=after&&k>=.42?'':'none';
+  // الترتيب: الدرون ← الإشعار ← وصول رجل المرور ← المثلثات ← الإسعاف
+  const w=after?clamp((k-.18)/.12):0;
+  const seen=after&&k>=.18;
+  $('of').style.display=seen?'':'none';move('of',365-w*165,300+w*45);$('off').setAttribute('opacity',seen?1:0);
+  for(let i=0;i<6;i++)$('s'+i).style.display=after?'none':'';
+  $('cones').style.display=after?'':'none';
+  [...$('cones').children].forEach((c,i)=>c.style.display=k>=.3+i*.02?'':'none');
+  $('note').style.display=after&&k>=.12&&k<.24?'':'none';
+  $('fly').style.display=after?'':'none';move('fly',30+clamp(k/.12)*120,222);
+}
+function fly(k){
+  const p=$('pA'),q=p.getPointAtLength(clamp(k/.4)*p.getTotalLength());
+  // الدرون يطير في المساحة بين الشارعين حتى لا يغطي الأسماء
+  $('dr').setAttribute('transform',`translate(${(k>0?q.x:80)-202} ${(k>0?(q.y>145?q.y-48:q.y+48):145)-110})`);
+}
+function reset(){
+  cancelAnimationFrame(raf);timers.forEach(clearTimeout);timers=[];
+  $('bB').setAttribute('aria-pressed',!after);$('bA').setAttribute('aria-pressed',after);
+  $('pA').setAttribute('opacity',after?1:0);$('pB').setAttribute('opacity',after?0:1);
+  document.querySelectorAll('.long').forEach(e=>e.style.display=after?'none':'');
+  $('legend').textContent=after?'مسار الإسعاف: من اليوتيرن':'مسار الإسعاف: الطريق الطويل';
+  $('dr').setAttribute('opacity',after?1:.35);fly(0);
+  $('s1').setAttribute('fill','#C9A24B');
+  $('la').textContent='';$('lo').textContent='';
+  add('la','لا توجد إشعارات بعد');add('lo','لا توجد إشعارات بعد');
+  $('st').textContent=after?'الدرون جاهز للإقلاع.':'السائق يسلك الطريق المعتاد دون معرفة بالزحام.';
+  place(0);
+  $('go').disabled=false;
+  scene(0);
+}
+function drive(){
+  const total=after?7:18,ms=after?24000:16000;let t0;
+  const step=t=>{t0??=t;const k=Math.min((t-t0)/ms,1);
+    // قبل الدرون: بطء داخل منطقة الزحام
+    const f=after?Math.max(0,(k-.45)/.55):k<.2?k*1.3:k<.85?.26+(k-.2)*.74:.741+(k-.85)*1.727;
+    place(Math.min(f,1));if(after)fly(k);scene(k);
+    $('st').textContent=k<1?(after&&k<.45?(k<.12?'1. الدرون يسبق ويقرأ الطريق…':k<.3?'2. التنبيه وصل لرجل المرور…':'3. رجل المرور يقفل اليوتيرن على السيارات…'):`الوقت المنقضي: ${Math.floor(k*total)} من ${total} ${total<11?'دقائق':'دقيقة'}`):`وصل الإسعاف خلال ${total} ${total<11?'دقائق':'دقيقة'}.`;
+    if(k<1)raf=requestAnimationFrame(step);else $('go').disabled=false};
+  raf=requestAnimationFrame(step);
+}
+function officer(n,eta){
+  const li=add('lo',`إسعاف قادم خلال ${eta}. أقفل اليوتيرن على السيارات.`),b=document.createElement('button');
+  b.textContent='تم قفل اليوتيرن | U-turn closed';
+  b.onclick=()=>{b.disabled=true;b.textContent='اليوتيرن للإسعاف فقط | Ambulance only';$('s'+n).setAttribute('fill','#2E8B57');add('la','رجل المرور أقفل اليوتيرن، والممر لك')};
+  li.appendChild(b);
+}
+$('go').onclick=()=>{
+  reset();$('go').disabled=true;$('la').textContent='';$('lo').textContent='';
+  if(!after){add('la','لا يوجد تنبيه بالزحام');add('lo','لم يصل أي بلاغ لرجل المرور');drive();return}
+  $('st').textContent='الدرون يمسح الطريق ويقيس كثافة السيارات…';
+  drive();
+  const respond=i=>{const x=$('lo').querySelectorAll('button')[i];x&&x.click()};
+  timers=[setTimeout(()=>{
+    
+    add('la','زحام شديد في الطريق الرئيسي (سرعة السير 8 كم/س)');
+    add('la','طريق مختصر: اليوتيرن القريب، 7 دقائق بدلًا من 18');
+    officer(1,'دقيقتين');
+  },3400),setTimeout(()=>respond(0),10100)];
+};
+$('bB').onclick=()=>{after=false;reset()};
+$('bA').onclick=()=>{after=true;reset()};
+reset();
+requestAnimationFrame(flow);
+// الواجهة بالعرض: تصغير اللوحة لتناسب الشاشة
+const fit=()=>document.body.style.zoom=Math.min(1,document.documentElement.clientWidth/1000);
+addEventListener('resize',fit);fit();
+// كل شاشة في نافذة مغلقة
+const q=x=>document.querySelector(x),sec=document.querySelectorAll('.two section');
+const wins=document.createElement('div');wins.className='wins';
+$('sc').parentNode.querySelector('h2').remove();
+const screens=[
+ ['مشهد اليوتيرن',[$('sc').parentNode]],
+ ['خريطة الرحلة',[$('pA').closest('.box')]],
+ ['شاشة سائق الإسعاف',[sec[0].querySelector('.box')]],
+ ['شاشة رجل المرور',[sec[1].querySelector('.box')]],
+ ['مقارنة الوقت',[q('.times'),q('.times+p')]],
+ ['شاشة قراءة الدرون',[$('dv')]]
+].map(([title,els])=>{
+  const d=document.createElement('details');d.className='win';
+  d.innerHTML=`<summary>${title}</summary><div></div>`;
+  d.lastChild.append(...els);wins.append(d);return d;
+});
+q('.two').remove();q('main').append(wins);
+const map=screens[1];map.open=true;map.classList.add('fixed');
+map.firstChild.onclick=e=>e.preventDefault();
+$('go').addEventListener('click',()=>screens.forEach((d,i)=>{if(i<2||after&&(i<4||i===5))d.open=true}));
+</script>
+</body>
+</html>
